@@ -24,4 +24,4 @@ This project was created to practice web design fundamentals, focusing on layout
 
 🚀 Live Demo
 
-(You can add your GitHub Pages link here once deployed)
+(https://jai3141.github.io/Simple-food-menu-website/)
